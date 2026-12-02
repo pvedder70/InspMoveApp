@@ -13,6 +13,7 @@ class AuthInterceptor @Inject constructor(private val tokens: TokenStore) : Inte
         val request = chain.request().newBuilder()
             .apply { if (token != null) header("Authorization", "Bearer $token") }
             .build()
+
         return chain.proceed(request)
     }
 }
