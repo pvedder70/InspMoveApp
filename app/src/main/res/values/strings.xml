@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">InspMoveApp</string>
+
+    <string name="no_network_available">Kein Netzwerk verfügbar</string>
+    <string name="no_connection_to_the_service">Keine Verbindung zum Service</string>
+    <string name="an_error_has_occurred">Es ist ein Fehler aufgetreten</string>
+    <string name="service_error">Servicefehler</string>
+
+    <string name="nxtbase_configuration">hf_use_description|Nxtbase Einstellungen</string>
+    <string name="system_client">System / Client</string>
+
+    <string name="user_name">Benutzername</string>
+    <string name="password">Passwort</string>
+    <string name="login">Anmelden</string>
+
+    <string name="enter_user">hf_use_description|Benutzername</string>
+    <string name="enter_password">hf_use_description|Passwort</string>
+
+    <string name="scan_user">hf_use_description|Anwender scannen</string>
+    <string name="scan_password">hf_use_description|Passwort scannen</string>
+    <string name="scan_user_help">Anwender scannen</string>
+    <string name="scan_password_help">Passwort scannen</string>
+    <string name="wrong_user_id_or_password">Ungültiger Benutzer oder ungültiges Passwort</string>
+</resources>
